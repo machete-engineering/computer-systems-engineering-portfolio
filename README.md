@@ -60,3 +60,27 @@ My goal is to develop my technical knowledge and practical engineering experienc
 
 - GitHub: [My GitHub Profile](https://github.com/machete-engineering)
 - Location: South Africa
+## Engineering Projects
+
+### 01. IoT Smart Environment Monitoring System
+
+**Status:** Completed — Simulation Tested
+
+An ESP32-based IoT system that monitors temperature
+and humidity, displays real-time sensor readings,
+provides high-temperature alerts and uploads data
+to the ThingSpeak cloud platform.
+
+**Technologies:** ESP32, C++, Arduino, Wokwi,
+ThingSpeak, Wi-Fi, HTTP and I2C.
+
+**Skills demonstrated:**
+- Embedded systems programming
+- Sensor and microcontroller interfacing
+- Wireless communication
+- Cloud integration
+- System testing and troubleshooting
+- Technical documentation
+
+[View Project Repository](https://github.com/machete-engineering/Iot-smart-environment-monitor)
+
